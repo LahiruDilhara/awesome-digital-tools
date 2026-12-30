@@ -4,7 +4,7 @@ Part of **Agent Ecosystem**.
 
 Servers exposing tools and data to MCP clients.
 
-15 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+16 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
@@ -19,6 +19,7 @@ Servers exposing tools and data to MCP clients.
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free | unknown |
 | [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium | unknown |
 | [Leadsets](https://leadsets.ai) | Hosted data service for finding B2B prospects, enriching people and company records, and checking work email addresses through an API or MCP. | — | freemium | unknown |
+| [Libo MCP](https://libokang.com/mcp) | A hosted MCP server that calculates true solar time, generates traditional Chinese astrology charts and retrieves saved charts from a Libo account. | — | freemium | no |
 | [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid | no |
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source | unknown |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source | yes |

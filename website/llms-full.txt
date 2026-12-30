@@ -985,6 +985,15 @@ Licence of this document and the dataset: CC0-1.0.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
 - verification: maintainer_submitted as of 2026-12-28
 
+## Libo MCP
+- id: libo-mcp
+- website: https://libokang.com/mcp
+- repository: none
+- categories: mcp-servers
+- summary: A hosted MCP server that calculates true solar time, generates traditional Chinese astrology charts and retrieves saved charts from a Libo account.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: False; no signup: False; API: None; MCP: None
+- verification: maintainer_submitted as of 2026-12-31
+
 ## LibreOffice
 - id: libreoffice
 - website: https://libreoffice.org

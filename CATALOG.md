@@ -1,6 +1,6 @@
 # Catalog
 
-Generated index of 217 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 218 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
@@ -12,7 +12,7 @@ Generated index of 217 reviewed tools, grouped by category. The source of truth 
 - [Everyday Digital Tools](#everyday-tools) (41)
 - [Business and Startup Tools](#business-startup) (33)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (48)
+- [Agent Ecosystem](#agent-ecosystem) (49)
 - [Other Categories](#other) (42)
 
 ## Artificial Intelligence
@@ -852,6 +852,7 @@ Servers exposing tools and data to MCP clients.
 | [Health Vietnam](https://healthvietnam.com/en) | Free public health platform providing browser-based clinical calculators, evidence-based medical quizzes, a searchable Vietnam facility directory, and a zero-auth read-only Remote MCP server. | CC-BY-4.0 | free |
 | [Keenable](https://keenable.ai) | Hosted search service that gives AI agents ranked web results with excerpts and converts web pages into Markdown, accessible through SDKs, a CLI and MCP. | — | freemium |
 | [Leadsets](https://leadsets.ai) | Hosted data service for finding B2B prospects, enriching people and company records, and checking work email addresses through an API or MCP. | — | freemium |
+| [Libo MCP](https://libokang.com/mcp) | A hosted MCP server that calculates true solar time, generates traditional Chinese astrology charts and retrieves saved charts from a Libo account. | — | freemium |
 | [MartLLM](https://martllm.com) | Hosted API that serves text, image, video, music and speech models from many model makers behind one key, with OpenAI- and Anthropic-compatible endpoints and an MCP server for AI assistants and agents. | — | paid |
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
