@@ -1,0 +1,36 @@
+{
+  "$schema_version": "1.0.0",
+  "id": "libo-mcp",
+  "name": "Libo MCP",
+  "description": "A hosted MCP server that calculates true solar time, generates traditional Chinese astrology charts and retrieves saved charts from a Libo account.",
+  "website": "https://libokang.com/mcp",
+  "documentation": "https://github.com/AskKumptenchen/libo-mcp",
+  "repository": null,
+  "categories": [
+    "mcp-servers"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "free_plan": true,
+    "price": null,
+    "currency": null,
+    "limitations": [
+      "Chart calculations are rate limited. Readings use account quota and may consume points."
+    ]
+  },
+  "self_hosted": false,
+  "no_signup": false,
+  "verification": {
+    "status": "maintainer_submitted",
+    "last_checked": "2026-12-31",
+    "sources": [
+      "https://libokang.com/mcp",
+      "https://github.com/AskKumptenchen/libo-mcp"
+    ]
+  },
+  "submitted_by": "AskKumptenchen",
+  "maintainer_affiliation": true,
+  "status": "active",
+  "added_at": "2026-12-31",
+  "updated_at": "2026-12-31"
+}

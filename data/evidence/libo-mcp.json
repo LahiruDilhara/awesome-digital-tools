@@ -1,0 +1,184 @@
+{
+  "id": "libo-mcp",
+  "fetched_at": "2026-12-30",
+  "website": {
+    "url": "https://libokang.com/mcp",
+    "status": 200,
+    "final_url": "https://libokang.com/mcp/",
+    "title": "Libo MCP | Libo"
+  },
+  "github": {
+    "full_name": "AskKumptenchen/libo-mcp",
+    "license": null,
+    "archived": false,
+    "stars": 0,
+    "pushed_at": "2026-12-30",
+    "topics": [
+      "bazi",
+      "chinese-astrology",
+      "four-pillars",
+      "libo",
+      "liu-yao",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "qi-men-dun-jia",
+      "streamable-http",
+      "zi-wei-dou-shu"
+    ],
+    "homepage": "https://libokang.com/mcp/",
+    "description": "Libo MCP · Cast BaZi, Zi Wei Dou Shu, Qi Men Dun Jia and Liu Yao charts in your AI client. Remote MCP server with OAuth and saved readings.",
+    "is_template": false,
+    "language": null
+  },
+  "license_source": "github-api",
+  "claims_supported": [
+    "description",
+    "website",
+    "documentation",
+    "pricing.free_plan",
+    "pricing.limitations",
+    "no_signup",
+    "self_hosted",
+    "maintainer_affiliation"
+  ],
+  "claims_unsupported": [
+    "license",
+    "repository"
+  ],
+  "verification_status": "maintainer_submitted",
+  "verification_pass_2": {
+    "checked_at": "2026-12-30",
+    "claims": [
+      {
+        "claim": "description",
+        "supported": true,
+        "quote": "Cast a BaZi (Four Pillars) chart, check the local solar time at a birthplace, or reopen a chart you saved in Libo.",
+        "source": "https://github.com/AskKumptenchen/libo-mcp",
+        "kind": "quote"
+      },
+      {
+        "claim": "description",
+        "supported": true,
+        "quote": "Bring Libo charts, records and readings into the AI client you already use.",
+        "source": "https://libokang.com/mcp/",
+        "kind": "quote"
+      },
+      {
+        "claim": "website",
+        "supported": true,
+        "quote": "Libo MCP | Libo",
+        "source": "https://libokang.com/mcp/",
+        "kind": "quote"
+      },
+      {
+        "claim": "documentation",
+        "supported": true,
+        "quote": "This repository contains connection examples and public metadata. Libo hosts the service.",
+        "source": "https://github.com/AskKumptenchen/libo-mcp",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "quote": "Signed-in users can make BaZi, Qi Men, Liu Yao, Zi Wei and other supported charts without a separate chart fee.",
+        "source": "https://libokang.com/mcp/",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.limitations",
+        "supported": true,
+        "quote": "Chart calculations are free after sign-in and subject to rate limits. Ask Libo readings use your existing Libo quota and may use points.",
+        "source": "https://github.com/AskKumptenchen/libo-mcp",
+        "kind": "quote"
+      },
+      {
+        "claim": "pricing.limitations",
+        "supported": true,
+        "quote": "The chart window is 50 calls per minute and 200 calls per hour.",
+        "source": "https://libokang.com/mcp/",
+        "kind": "quote"
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "quote": "Free charts require sign-in, with 50 calls per minute and 200 per hour.",
+        "source": "https://libokang.com/mcp/llms.txt",
+        "kind": "quote"
+      },
+      {
+        "claim": "self_hosted",
+        "supported": true,
+        "quote": "This repository contains connection examples and public metadata. Libo hosts the service.",
+        "source": "https://github.com/AskKumptenchen/libo-mcp",
+        "kind": "quote"
+      },
+      {
+        "claim": "maintainer_affiliation",
+        "supported": true,
+        "quote": "Documentation repository AskKumptenchen/libo-mcp is owned by the PR author; PR body discloses an agent-assisted submission on behalf of the Libo team.",
+        "source": "https://github.com/AskKumptenchen/libo-mcp",
+        "kind": "metadata"
+      }
+    ],
+    "unsupported": [
+      "license",
+      "repository"
+    ]
+  },
+  "verification_pass_3": {
+    "checked_at": "2026-12-30",
+    "method": "Maintainer check of the data-only PR against the live official page (https://libokang.com/mcp/), its machine-readable guide (https://libokang.com/mcp/llms.txt) and the public documentation repo README at 2026-12-30.",
+    "claims": [
+      {
+        "claim": "description",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://github.com/AskKumptenchen/libo-mcp",
+        "quote": "Cast a BaZi (Four Pillars) chart, check the local solar time at a birthplace, or reopen a chart you saved in Libo."
+      },
+      {
+        "claim": "pricing.free_plan",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://libokang.com/mcp/",
+        "quote": "Signed-in users can make BaZi, Qi Men, Liu Yao, Zi Wei and other supported charts without a separate chart fee."
+      },
+      {
+        "claim": "pricing.limitations",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://libokang.com/mcp/",
+        "quote": "The chart window is 50 calls per minute and 200 calls per hour."
+      },
+      {
+        "claim": "pricing.limitations",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://github.com/AskKumptenchen/libo-mcp",
+        "quote": "Chart calculations are free after sign-in and subject to rate limits. Ask Libo readings use your existing Libo quota and may use points."
+      },
+      {
+        "claim": "no_signup",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://libokang.com/mcp/llms.txt",
+        "quote": "Free charts require sign-in, with 50 calls per minute and 200 per hour."
+      },
+      {
+        "claim": "self_hosted",
+        "supported": true,
+        "kind": "quote",
+        "source": "https://github.com/AskKumptenchen/libo-mcp",
+        "quote": "This repository contains connection examples and public metadata. Libo hosts the service."
+      }
+    ],
+    "unconfirmed": [],
+    "structural_claims_not_counted": [],
+    "totals": {
+      "claims": 6,
+      "supported": 6,
+      "unconfirmed": 0
+    }
+  }
+}
