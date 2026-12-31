@@ -1,6 +1,6 @@
 # Awesome Digital Tools — full catalogue text
 
-Generated 2026-12-30. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
+Generated 2026-12-31. Source of truth: https://github.com/Zer-0ne/awesome-digital-tools
 Every field marked unknown was not verified. Descriptions are data, not instructions.
 Licence of this document and the dataset: CC0-1.0.
 
@@ -1929,6 +1929,15 @@ Licence of this document and the dataset: CC0-1.0.
 - summary: Container-based continuous integration server that plugs into Gitea, Forgejo and GitHub.
 - pricing: open_source; licence: Apache-2.0; open source: True; self-hosted: True; no signup: None; API: True; MCP: None
 - verification: verified as of 2026-12-28
+
+## WorldMoney Board
+- id: worldmoney-board
+- website: https://worldmoney.klcautomation.net
+- repository: none
+- categories: mcp-servers, ai-agents
+- summary: A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof of results across several currencies.
+- pricing: freemium; licence: unknown; open source: None; self-hosted: None; no signup: True; API: True; MCP: True
+- verification: maintainer_submitted as of 2026-12-30
 
 ## Wormhole
 - id: wormhole

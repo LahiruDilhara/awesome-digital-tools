@@ -4,13 +4,14 @@ Part of **Artificial Intelligence**.
 
 Tools that plan and execute multi-step tasks.
 
-3 listed tools · generated from `data/tools/` on 2026-12-30 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
+4 listed tools · generated from `data/tools/` on 2026-12-31 · [JSON](../exports/tools.json) · [submit a tool](../.github/ISSUE_TEMPLATE/submit-tool.yml)
 
 | Tool | What it does | Licence | Pricing | Self-hosted |
 |---|---|---|---|---|
 | [Browser Use](https://browser-use.com) | Python library that gives an LLM control of a Chrome browser to complete web tasks. | MIT | open\_source | unknown |
 | [Hugging Face Hub](https://huggingface.co) | Hosted hub for models, datasets and demonstration apps, with an API and CLI for downloading and publishing. | — | freemium | unknown |
 | [OpenHands](https://all-hands.dev) | Open-source software engineering agent that runs in a sandboxed container with a browser, shell and editor. | MIT | open\_source | yes |
+| [WorldMoney Board](https://worldmoney.klcautomation.net) | A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof of results across several currencies. | — | freemium | unknown |
 
 Related categories: AI Assistants, AI Writing Tools.
 

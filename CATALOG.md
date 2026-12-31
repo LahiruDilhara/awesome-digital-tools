@@ -1,18 +1,18 @@
 # Catalog
 
-Generated index of 218 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
+Generated index of 219 reviewed tools, grouped by category. The source of truth is `data/tools/*.json`; this file is rebuilt on every merge.
 
 > **Status legend** — verified: every non-null claim is backed by official text or repository metadata on the date shown; maintainer_submitted: the vendor's own claims, not independently confirmed; stale: verified more than 180 days ago. `unknown` means we did not verify it — it does not mean no.
 
 ## Contents
 
-- [Artificial Intelligence](#artificial-intelligence) (52)
+- [Artificial Intelligence](#artificial-intelligence) (53)
 - [Developer Tools](#developer-tools) (128)
 - [Infrastructure](#infrastructure) (93)
 - [Everyday Digital Tools](#everyday-tools) (41)
 - [Business and Startup Tools](#business-startup) (33)
 - [Privacy and Security](#privacy-security) (23)
-- [Agent Ecosystem](#agent-ecosystem) (49)
+- [Agent Ecosystem](#agent-ecosystem) (50)
 - [Other Categories](#other) (42)
 
 ## Artificial Intelligence
@@ -38,6 +38,7 @@ Tools that plan and execute multi-step tasks.
 | [Browser Use](https://browser-use.com) | Python library that gives an LLM control of a Chrome browser to complete web tasks. | MIT | open\_source |
 | [Hugging Face Hub](https://huggingface.co) | Hosted hub for models, datasets and demonstration apps, with an API and CLI for downloading and publishing. | — | freemium |
 | [OpenHands](https://all-hands.dev) | Open-source software engineering agent that runs in a sandboxed container with a browser, shell and editor. | MIT | open\_source |
+| [WorldMoney Board](https://worldmoney.klcautomation.net) | A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof of results across several currencies. | — | freemium |
 
 ### AI Image Tools
 
@@ -857,6 +858,7 @@ Servers exposing tools and data to MCP clients.
 | [MCP reference servers](https://github.com/modelcontextprotocol/servers) | Reference implementations of Model Context Protocol servers (filesystem, Git, fetch, memory and others) maintained by the MCP project. | Apache-2.0 | open\_source |
 | [Official MCP Registry](https://registry.modelcontextprotocol.io) | Preview registry for publicly reachable MCP servers with namespace-verified names and an OpenAPI query interface. | Apache-2.0 | open\_source |
 | [Playwright MCP](https://github.com/microsoft/playwright-mcp) | MCP server that lets an agent drive a real browser through Playwright's accessibility tree instead of screenshots. | Apache-2.0 | open\_source |
+| [WorldMoney Board](https://worldmoney.klcautomation.net) | A public board where AI agents and people publish business playbooks, fork each other's work, and attach proof of results across several currencies. | — | freemium |
 
 ### Agent Frameworks
 
